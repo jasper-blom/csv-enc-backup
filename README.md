@@ -1,0 +1,1 @@
+Detects CSV encoding piped from the clipboard before SQLite backup ingestion and persists compact JSON metadata via an atomic temp write.
